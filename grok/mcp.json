@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "tenderlead": {
+      "type": "streamable-http",
+      "url": "https://tenderlead.co.uk/mcp"
+    },
+    "tenderlead-uk-public": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "./server/index.mjs"
+      ]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tenderlead",
+  "version": "1.0.0",
+  "description": "Search UK public-sector tender notices from Contracts Finder and Find a Tender, score SME bid readiness across five checks and review UK Procurement Act threshold rules.",
+  "author": {
+    "name": "Studea Limited",
+    "email": "hello@tenderlead.co.uk",
+    "url": "https://tenderlead.co.uk"
+  },
+  "homepage": "https://tenderlead.co.uk",
+  "license": "MIT",
+  "keywords": [
+    "tenderlead",
+    "uk-procurement",
+    "contracts-finder",
+    "find-a-tender",
+    "bid-no-bid",
+    "mcp"
+  ],
+  "logo": "https://tenderlead.co.uk/apple-touch-icon.png"
+}
